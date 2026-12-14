@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Ovideas</title>
+  <link>https://ovideas.github.io/</link>
+  <description>Portal CMS cepat dan ringan berbasis Rust dan SQLite.</description>
+  <item>
+    <title>Selamat Datang di Ovideas</title>
+    <link>https://ovideas.github.io/post/selamat-datang-di-ovideas</link>
+    <guid>https://ovideas.github.io/post/selamat-datang-di-ovideas</guid>
+    <description>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</description>
+  </item>
+</channel>
+</rss>
