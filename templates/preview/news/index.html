@@ -4,59 +4,101 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WARTATEK.ID — Portal Berita Nasional &amp; Teknologi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --red:#b91c1c; --dark:#111827; --muted:#4b5563; --bg:#f3f4f6; }
-  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--dark);line-height:1.6}
-  .wp-preview-bar{background:#111827;color:#e5e7eb;font-size:.8rem;padding:.5rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  :root { --red:#dc2626; --dark:#0f172a; --muted:#475569; --bg:#f1f5f9; }
+  *{box-sizing:border-box} body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--dark);line-height:1.6}
+  .wp-preview-bar{background:#090d16;color:#e5e7eb;font-size:.8rem;padding:.55rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
   .wp-preview-bar a{color:#facc15;text-decoration:none;font-weight:700}
-  .masthead{background:#fff;border-bottom:1px solid #e5e7eb;padding:1.25rem 1.5rem}
-  .masthead-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
-  .logo{font-family:Georgia,serif;font-size:2rem;font-weight:900;color:var(--red);letter-spacing:-.03em}
+  .masthead{background:#fff;border-bottom:1px solid #e2e8f0;padding:1.25rem 1.5rem}
+  .masthead-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+  .logo{font-family:'Merriweather',Georgia,serif;font-size:2.1rem;font-weight:900;color:var(--red);letter-spacing:-.03em}
   .nav-bar{background:var(--dark);color:#fff}
-  .nav-inner{max-width:1160px;margin:0 auto;padding:.65rem 1.5rem;display:flex;gap:1.25rem;flex-wrap:wrap}
-  .nav-inner a{color:#f9fafb;text-decoration:none;font-size:.88rem;font-weight:700} .nav-inner a:hover{color:#fca5a5}
-  .ticker{background:var(--red);color:#fff;font-size:.85rem;font-weight:700;padding:.45rem 1.5rem}
-  .ticker-inner{max-width:1160px;margin:0 auto}
-  .wrap{max-width:1160px;margin:1.75rem auto;padding:0 1.5rem;display:grid;grid-template-columns:2.1fr 1fr;gap:1.5rem}
-  @media(max-width:860px){.wrap{grid-template-columns:1fr}}
-  .headline{background:#fff;border-radius:10px;padding:1.75rem;border:1px solid #e5e7eb;margin-bottom:1.25rem}
-  .headline h1{margin:.5rem 0;font-family:Georgia,serif;font-size:1.9rem;line-height:1.25}
+  .nav-inner{max-width:1200px;margin:0 auto;padding:.7rem 1.5rem;display:flex;gap:1.35rem;flex-wrap:wrap}
+  .nav-inner a{color:#f8fafc;text-decoration:none;font-size:.88rem;font-weight:700} .nav-inner a:hover{color:#fca5a5}
+  .ticker{background:var(--red);color:#fff;font-size:.84rem;font-weight:700;padding:.5rem 1.5rem}
+  .ticker-inner{max-width:1200px;margin:0 auto}
+  .wrap{max-width:1200px;margin:2rem auto;padding:0 1.5rem;display:grid;grid-template-columns:2.15fr 1fr;gap:1.75rem}
+  @media(max-width:900px){.wrap{grid-template-columns:1fr}}
+  .headline{background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e2e8f0;margin-bottom:1.5rem;box-shadow:0 6px 22px -12px rgba(15,23,42,.12)}
+  .headline-img{width:100%;height:340px;object-fit:cover;display:block}
+  .headline-body{padding:1.65rem}
+  .headline h1{margin:.5rem 0 .65rem;font-family:'Merriweather',Georgia,serif;font-size:1.85rem;line-height:1.3}
   .headline h1 a{color:var(--dark);text-decoration:none}
-  .cat{display:inline-block;background:#fee2e2;color:var(--red);font-size:.75rem;font-weight:800;padding:.2rem .6rem;border-radius:4px;text-transform:uppercase}
-  .mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
-  .mini-card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:1.2rem}
-  .mini-card h3{margin:.45rem 0;font-size:1.05rem} .mini-card h3 a{color:var(--dark);text-decoration:none}
-  .mini-card p{margin:0;color:var(--muted);font-size:.88rem}
-  .side{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:1.35rem;height:fit-content}
-  .side h3{margin:0 0 .85rem;border-bottom:2px solid var(--red);padding-bottom:.4rem}
-  .side ul{list-style:none;padding:0;margin:0} .side li{padding:.65rem 0;border-bottom:1px solid #f3f4f6;font-size:.92rem}
-  .side li span{color:var(--red);font-weight:900;margin-right:.35rem} .side a{color:var(--dark);text-decoration:none;font-weight:600}
-  footer{background:var(--dark);color:#9ca3af;padding:2.5rem 1.5rem;margin-top:3rem}
-  .foot-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.88rem}
+  .cat{display:inline-block;background:#fee2e2;color:var(--red);font-size:.72rem;font-weight:800;padding:.2rem .6rem;border-radius:6px;text-transform:uppercase}
+  .date{color:var(--muted);font-size:.78rem;margin-left:.4rem;font-weight:600}
+  .mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+  .mini-card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden}
+  .mini-img{width:100%;height:155px;object-fit:cover;display:block}
+  .mini-body{padding:1.15rem}
+  .mini-card h3{margin:.45rem 0;font-size:1.05rem;line-height:1.35} .mini-card h3 a{color:var(--dark);text-decoration:none}
+  .mini-card p{margin:0;color:var(--muted);font-size:.87rem}
+  .side{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:1.4rem;height:fit-content}
+  .side h3{margin:0 0 .9rem;border-bottom:3px solid var(--red);padding-bottom:.45rem;font-size:1.1rem}
+  .side ul{list-style:none;padding:0;margin:0} .side li{padding:.8rem 0;border-bottom:1px solid #f1f5f9;display:flex;gap:.75rem;align-items:flex-start}
+  .side li:last-child{border-bottom:none}
+  .num{color:var(--red);font-weight:900;font-size:1.1rem;line-height:1.2}
+  .side a{color:var(--dark);text-decoration:none;font-weight:700;font-size:.93rem;display:block;line-height:1.35}
+  .side small{color:var(--muted);font-size:.76rem}
+  footer{background:var(--dark);color:#94a3b8;padding:3rem 1.5rem;margin-top:3.5rem}
+  .foot-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;font-size:.88rem}
+  @media(max-width:768px){.foot-inner{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wp-preview-bar">
-  <span>Preview Tema: <strong>Ovideas News (Free Edition)</strong> &mdash; Fitur Pro: Slot Iklan AdSense, Dark Reader &amp; Video News</span>
+  <span>Preview Tema: <strong>Ovideas News (Free Edition)</strong> &mdash; Fitur Pro: Slot Iklan, Dark Reader &amp; Video News</span>
   <div><a href="/templates/download/news">Download ZIP (Gratis)</a> &middot; <a href="/templates">&larr; Kembali</a></div>
 </div>
-<div class="masthead"><div class="masthead-inner"><div class="logo">WARTATEK.ID</div><div style="color:var(--muted);font-size:.88rem">Independen &bull; Tajam &bull; Terpercaya</div></div></div>
-<div class="nav-bar"><nav class="nav-inner"><a href="#">Beranda</a><a href="/category/umum">Umum</a><a href="#terpopuler">Terpopuler</a></nav></div>
+<div class="masthead"><div class="masthead-inner"><div class="logo">WARTATEK.ID</div><div style="color:var(--muted);font-size:.88rem;font-weight:600">Edisi Senin, 14 Desember 2026 &bull; Independen &amp; Terpercaya</div></div></div>
+<div class="nav-bar"><nav class="nav-inner"><a href="#">Beranda</a><a href="#">Nasional</a><a href="#">Teknologi</a><a href="#">Ekonomi</a><a href="/category/umum">Umum</a><a href="#terpopuler">Terpopuler</a></nav></div>
 <div class="ticker"><div class="ticker-inner">TERKINI: Selamat Datang di Ovideas</div></div>
 <main class="wrap">
   <div>
     <article class="headline">
-      <span class="cat">Berita Utama</span>
-      <h1><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h1>
-      <p style="color:var(--muted);margin:0">Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
+      <img src="/static/previews/news.jpg" alt="Selamat Datang di Ovideas" class="headline-img">
+      <div class="headline-body">
+        <span class="cat">Umum</span> <small class="date">2026-12-14 04:08:13</small>
+        <h1><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h1>
+        <p style="color:var(--muted);margin:0">Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
+      </div>
     </article>
-    <div class="mini-grid"><article class="mini-card"><span class="cat">Umum</span><h3><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h3><p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p></article></div>
+    <div class="mini-grid"><article class="mini-card">
+                    <img src="/static/previews/campus.jpg" alt="Transformasi Media Digital: Kecepatan &amp; Kepercayaan Jadi Kunci Utama Pembaca" class="mini-img">
+                    <div class="mini-body">
+                        <span class="cat">Teknologi</span> <small class="date">14 Des 2026</small>
+                        <h3><a href="#">Transformasi Media Digital: Kecepatan &amp; Kepercayaan Jadi Kunci Utama Pembaca</a></h3>
+                        <p>Redaksi modern kini memprioritaskan pengalaman baca bebas gangguan iklan berat dan waktu muat di bawah satu detik.</p>
+                    </div>
+                </article><article class="mini-card">
+                    <img src="/static/previews/journal.jpg" alt="Ekonomi Digital Asia Tenggara Diproyeksikan Tumbuh 22% pada Tahun Mendatang" class="mini-img">
+                    <div class="mini-body">
+                        <span class="cat">Ekonomi</span> <small class="date">13 Des 2026</small>
+                        <h3><a href="#">Ekonomi Digital Asia Tenggara Diproyeksikan Tumbuh 22% pada Tahun Mendatang</a></h3>
+                        <p>Sektor layanan cloud, pembayaran digital, dan pendidikan daring menjadi motor pertumbuhan terbesar.</p>
+                    </div>
+                </article><article class="mini-card">
+                    <img src="/static/previews/campus.jpg" alt="Inovasi Infrastruktur Kota Pintar Mulai Diterapkan di Lima Kota Metropolitan" class="mini-img">
+                    <div class="mini-body">
+                        <span class="cat">Nasional</span> <small class="date">12 Des 2026</small>
+                        <h3><a href="#">Inovasi Infrastruktur Kota Pintar Mulai Diterapkan di Lima Kota Metropolitan</a></h3>
+                        <p>Integrasi sensor lalu lintas dan layanan publik berbasis web memangkas waktu tunggu warga hingga 40 persen.</p>
+                    </div>
+                </article><article class="mini-card">
+                    <img src="/static/previews/journal.jpg" alt="Jurnalisme Data: Cara Baru Menyajikan Liputan Investigasi yang Interaktif" class="mini-img">
+                    <div class="mini-body">
+                        <span class="cat">Opini</span> <small class="date">11 Des 2026</small>
+                        <h3><a href="#">Jurnalisme Data: Cara Baru Menyajikan Liputan Investigasi yang Interaktif</a></h3>
+                        <p>Visualisasi data terbuka membantu publik memahami kebijakan anggaran secara transparan dan akurat.</p>
+                    </div>
+                </article></div>
   </div>
   <aside class="side" id="terpopuler">
     <h3>Berita Terpopuler</h3>
-    <ul><li><span>#1</span> <a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></li></ul>
+    <ul><li><span class="num">01</span><div><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a><small>Umum &bull; 2026-12-14 04:08:13</small></div></li><li><span class="num">02</span><div><a href="#">Transformasi Media Digital: Kecepatan &amp; Kepercayaan Jadi Kunci Utama Pembaca</a><small>Teknologi &bull; 14 Des 2026</small></div></li><li><span class="num">03</span><div><a href="#">Ekonomi Digital Asia Tenggara Diproyeksikan Tumbuh 22% pada Tahun Mendatang</a><small>Ekonomi &bull; 13 Des 2026</small></div></li><li><span class="num">04</span><div><a href="#">Inovasi Infrastruktur Kota Pintar Mulai Diterapkan di Lima Kota Metropolitan</a><small>Nasional &bull; 12 Des 2026</small></div></li><li><span class="num">05</span><div><a href="#">Jurnalisme Data: Cara Baru Menyajikan Liputan Investigasi yang Interaktif</a><small>Opini &bull; 11 Des 2026</small></div></li></ul>
   </aside>
 </main>
-<footer><div class="foot-inner"><strong>WARTATEK.ID &mdash; Portal Berita</strong><span>Redaksi &bull; Pedoman Media Siber &bull; Kontak</span></div></footer>
+<footer><div class="foot-inner"><div><strong style="color:#fff">WARTATEK.ID</strong><p style="margin:.4rem 0 0">Portal berita nasional, teknologi, dan ekonomi digital terpercaya.</p></div><div><strong style="color:#fff">Rubrik</strong><br>Nasional &bull; Teknologi &bull; Ekonomi</div><div><strong style="color:#fff">Redaksi</strong><br>Tentang Kami &bull; Pedoman Media Siber</div></div></footer>
 </body>
 </html>
