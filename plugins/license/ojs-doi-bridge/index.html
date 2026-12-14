@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lisensi Resmi OJS Citation &amp; DOI Bridge">
+    <title>Lisensi Pro OJS Citation &amp; DOI Bridge — Ovideas</title>
+    <link rel="alternate" type="application/rss+xml" title="Ovideas RSS" href="/feed.xml">
+    <link rel="stylesheet" href="/static/style.css">
+    <script>
+      (function() {
+        try {
+          if (localStorage.getItem('ovideas_theme') === 'dark') {
+            document.documentElement.classList.add('theme-dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="/" aria-label="Ovideas">
+                <img src="/static/ovideas-logo.png" alt="Ovideas" class="brand-logo">
+            </a>
+            <nav>
+                <a href="/">Beranda</a>
+                <a href="/templates">Templates</a>
+                <a href="/plugins">Plugins</a>
+                <a href="/download">Download</a>
+                
+                    <a href="/page/tentang">Tentang Ovideas</a>
+                
+                
+                <button type="button" class="theme-toggle" id="theme-toggle-btn" title="Mode Terang / Malam" aria-label="Ganti Tema">&#9790;</button>
+                <a href="/download" class="btn-nav">Unduh Ovideas</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        
+        <div class="container">
+            
+<section class="admin-panel">
+    <div class="card-top">
+        <span class="badge">Academic</span>
+        <span class="badge badge-pro">Rp 250.000 (Pro)</span>
+    </div>
+    <h1 style="margin: 0.5rem 0;">OJS Citation &amp; DOI Bridge <small style="color: var(--muted); font-weight: 500;">v1.0.0</small></h1>
+    <p style="color: var(--muted);">Modul integrasi metadata Crossref DOI, BibTeX export, dan indeksasi Google Scholar.</p>
+
+    <h3>Yang Anda Dapatkan:</h3>
+    <ul class="feature-list">
+        <li>Paket instalasi plugin <code>.zip</code> siap import langsung di <code>/admin/plugins</code></li>
+        <li>Lisensi penggunaan penuh untuk domain &amp; server Anda sendiri</li>
+        <li>Pembaruan versi &amp; dukungan teknis resmi selama 1 tahun</li>
+    </ul>
+
+    <div class="actions" style="margin-top: 1.5rem;">
+        <a href="https://github.com/ovideas/ovideas/issues/new?title=Order%20Lisensi%20Plugin%20Pro:%20OJS Citation &amp; DOI Bridge&body=Halo%20tim%20Ovideas%2C%20saya%20ingin%20memesan%20lisensi%20Pro%20untuk%20plugin%20OJS Citation &amp; DOI Bridge." target="_blank" rel="noopener" class="btn btn-yellow">Pesan Lisensi via GitHub</a>
+        <a href="/plugins" class="btn btn-secondary">&larr; Kembali ke Direktori Plugin</a>
+    </div>
+</section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <strong>Ovideas</strong>
+                <p style="margin: 0.35rem 0 0;">Platform CMS modern untuk portal web, media berita, kampus, jurnal ilmiah, dan bisnis digital.</p>
+            </div>
+            <div class="footer-links">
+                <a href="/templates">Direktori Template</a>
+                <a href="/plugins">Direktori Plugin</a>
+                <a href="/download">Unduh &amp; Instal</a>
+                <a href="https://github.com/ovideas/ovideas" target="_blank" rel="noopener">GitHub</a>
+                <a href="/sitemap.xml">Sitemap</a>
+                <a href="/feed.xml">RSS</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+      (function() {
+        var btn = document.getElementById('theme-toggle-btn');
+        if (!btn) return;
+        function syncIcon() {
+          var isDark = document.documentElement.classList.contains('theme-dark');
+          btn.innerHTML = isDark ? '&#9728;' : '&#9790;';
+        }
+        syncIcon();
+        btn.addEventListener('click', function() {
+          var isDark = document.documentElement.classList.toggle('theme-dark');
+          try { localStorage.setItem('ovideas_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+          syncIcon();
+        });
+      })();
+    </script>
+</body>
+</html>
