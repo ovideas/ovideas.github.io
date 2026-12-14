@@ -3,46 +3,105 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Universitas Nusantara — Live Preview Ovideas University (Free)</title>
+<title>Universitas Nusantara — Portal Resmi Kampus</title>
 <style>
-  :root { --primary:#0E7DA7; --sky:#1FABE1; --gold:#FFDB07; --dark:#0f172a; --muted:#475569; --bg:#f8fafc; }
-  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;color:var(--dark);background:var(--bg);line-height:1.6}
-  .topbar{background:var(--dark);color:#fff;font-size:.82rem;padding:.55rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
-  .topbar a{color:var(--gold);text-decoration:none;font-weight:700}
-  .free-notice{background:#fef9c3;color:#854d0e;padding:.55rem 1.5rem;font-size:.85rem;text-align:center;font-weight:600;border-bottom:1px solid #fde047}
-  header{background:#fff;border-bottom:1px solid #e2e8f0;padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
-  .brand{font-weight:800;font-size:1.25rem;color:var(--primary)}
-  nav a{margin-left:1.2rem;text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem}
-  .hero{background:linear-gradient(135deg,var(--primary),#084c66);color:#fff;padding:3.5rem 1.5rem;text-align:center}
-  .hero h1{font-size:2.3rem;margin:0 0 .75rem} .hero p{max-width:650px;margin:0 auto 1.5rem;opacity:.92}
-  .cta{display:inline-block;background:var(--gold);color:var(--dark);padding:.75rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none}
-  .wrap{max-width:1060px;margin:2.5rem auto;padding:0 1.5rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
-  .card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.4rem}
-  .card h3{margin:.4rem 0 .5rem} .card h3 a{color:var(--primary);text-decoration:none}
-  .tag{display:inline-block;background:#e0f2fe;color:var(--primary);font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:999px}
-  footer{background:var(--dark);color:#cbd5e1;text-align:center;padding:1.8rem 1.5rem;margin-top:3rem;font-size:.88rem}
+  :root { --navy:#0d2c4a; --blue:#165b9e; --gold:#eab308; --bg:#f8fafc; --text:#0f172a; --muted:#475569; }
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+  .wp-preview-bar{background:#111827;color:#e5e7eb;font-size:.8rem;padding:.5rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  .wp-preview-bar a{color:#facc15;text-decoration:none;font-weight:700}
+  .top-strip{background:var(--navy);color:#cbd5e1;font-size:.8rem;padding:.45rem 1.5rem}
+  .top-strip .inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+  header{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:20}
+  .nav-inner{max-width:1160px;margin:0 auto;padding:.9rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+  .univ-brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--navy)}
+  .crest{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--navy),var(--blue));color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.1rem}
+  .univ-brand strong{display:block;font-size:1.05rem;line-height:1.2} .univ-brand small{color:var(--muted);font-size:.76rem}
+  nav{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+  nav a{text-decoration:none;color:var(--text);font-weight:600;font-size:.9rem} nav a:hover{color:var(--blue)}
+  .hero{background:linear-gradient(120deg,rgba(13,44,74,.96),rgba(22,91,158,.9)),linear-gradient(45deg,#0d2c4a,#165b9e);color:#fff;padding:4.5rem 1.5rem}
+  .hero-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem;align-items:center}
+  @media(max-width:860px){.hero-inner{grid-template-columns:1fr}}
+  .hero h1{font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.15;margin:0 0 1rem}
+  .hero p{color:#e2e8f0;margin:0 0 1.5rem;max-width:560px}
+  .btn-gold{display:inline-block;background:var(--gold);color:#0f172a;padding:.8rem 1.45rem;border-radius:8px;font-weight:800;text-decoration:none}
+  .stats-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .stats-box div strong{display:block;font-size:1.5rem;color:var(--gold)} .stats-box div span{font-size:.82rem;color:#e2e8f0}
+  .section{max-width:1160px;margin:3rem auto;padding:0 1.5rem}
+  .sec-title{margin:0 0 1.25rem;font-size:1.55rem;color:var(--navy)}
+  .fac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+  .fac-card{background:#fff;border:1px solid #e2e8f0;border-top:4px solid var(--blue);border-radius:10px;padding:1.35rem}
+  .fac-card h3{margin:0 0 .4rem;color:var(--navy);font-size:1.05rem} .fac-card p{margin:0;color:var(--muted);font-size:.9rem}
+  .news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.25rem}
+  .news-card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden}
+  .news-thumb{height:130px;background:linear-gradient(135deg,#dbeafe,#eff6ff);display:flex;align-items:flex-end;padding:.85rem}
+  .news-thumb span{background:var(--navy);color:#fff;font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px}
+  .news-body{padding:1.25rem} .news-date{font-size:.78rem;color:var(--muted)}
+  .news-body h3{margin:.35rem 0 .5rem;font-size:1.08rem} .news-body h3 a{color:var(--navy);text-decoration:none}
+  .news-body p{margin:0;color:var(--muted);font-size:.9rem}
+  footer{background:var(--navy);color:#cbd5e1;padding:3rem 1.5rem;margin-top:4rem}
+  .foot-grid{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+  @media(max-width:768px){.foot-grid{grid-template-columns:1fr}}
+  footer h4{color:#fff;margin:0 0 .75rem} footer a{display:block;color:#cbd5e1;text-decoration:none;margin-bottom:.35rem;font-size:.9rem}
 </style>
 </head>
 <body>
-<div class="topbar">
-  <span>Live Preview Dinamis: <strong>Ovideas University (Versi Gratis)</strong></span>
-  <div><a href="/templates/download/university">Download ZIP</a> &middot; <a href="/templates">&larr; Direktori</a></div>
+<div class="wp-preview-bar">
+  <span>Preview Tema: <strong>Ovideas University (Free Edition)</strong> &mdash; Fitur Pro: Portal PMB Online &amp; Direktori Dosen</span>
+  <div><a href="/templates/download/university">Download ZIP (Gratis)</a> &middot; <a href="/templates">&larr; Kembali</a></div>
 </div>
-<div class="free-notice">Mode Gratis: Menampilkan maksimal 3 berita terbaru &amp; 3 kategori dari database. Fitur pencarian PMB &amp; direktori dosen tersedia di versi Pro.</div>
+<div class="top-strip"><div class="inner"><span>Admisi &amp; Informasi Akademik: (021) 555-0192 &bull; humas@nusantara.ac.id</span><span>Portal Mahasiswa &bull; E-Library &bull; Jurnal</span></div></div>
 <header>
-  <div class="brand">Universitas Nusantara</div>
-  <nav><a href="/category/umum">Umum</a></nav>
+  <div class="nav-inner">
+    <a href="#" class="univ-brand"><div class="crest">UN</div><div><strong>Universitas Nusantara</strong><small>Unggul, Berintegritas, Mendunia</small></div></a>
+    <nav>
+      <a href="#fakultas">Fakultas</a>
+      <a href="#berita">Berita</a>
+      <a href="/category/umum">Umum</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
 </header>
 <section class="hero">
-  <h1>Mencetak Inovator Masa Depan</h1>
-  <p>Portal resmi Universitas Nusantara yang terhubung langsung dengan database artikel &amp; pengumuman akademik Ovideas.</p>
-  <a class="cta" href="#berita">Lihat Pengumuman Akademik</a>
+  <div class="hero-inner">
+    <div>
+      <h1>Membentuk Pemimpin &amp; Inovator Berdaya Saing Global</h1>
+      <p>Temukan lebih dari 35 program studi terakreditasi unggul dengan kurikulum berbasis riset, kolaborasi industri, dan beasiswa penuh.</p>
+      <a href="#fakultas" class="btn-gold">Jelajahi Program Studi</a>
+    </div>
+    <div class="stats-box">
+      <div><strong>35+</strong><span>Program Studi</span></div>
+      <div><strong>18.400</strong><span>Mahasiswa Aktif</span></div>
+      <div><strong>94%</strong><span>Serapan Lulusan</span></div>
+      <div><strong>Unggul</strong><span>Akreditasi Institusi</span></div>
+    </div>
+  </div>
 </section>
-<main class="wrap" id="berita">
-  <h2>Berita &amp; Pengumuman Kampus (Dinamis)</h2>
-  <div class="grid"><article class="card"><span class="tag">Umum</span><h3><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h3><p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p></article></div>
-</main>
-<footer>Universitas Nusantara &mdash; Ovideas University Free Edition</footer>
+<section class="section" id="fakultas">
+  <h2 class="sec-title">Fakultas &amp; Sekolah Vokasi</h2>
+  <div class="fac-grid">
+    <div class="fac-card"><h3>Fakultas Teknik &amp; Informatika</h3><p>Informatika, Sistem Informasi, Teknik Elektro, dan Rekayasa Data.</p></div>
+    <div class="fac-card"><h3>Fakultas Ekonomi &amp; Bisnis</h3><p>Manajemen Digital, Akuntansi Publik, dan Ekonomi Syariah.</p></div>
+    <div class="fac-card"><h3>Fakultas Ilmu Sosial &amp; Hukum</h3><p>Ilmu Hukum, Administrasi Publik, dan Ilmu Komunikasi.</p></div>
+    <div class="fac-card"><h3>Sekolah Pascasarjana</h3><p>Program Magister dan Doktor lintas disiplin ilmu terapan.</p></div>
+  </div>
+</section>
+<section class="section" id="berita">
+  <h2 class="sec-title">Berita &amp; Pengumuman Kampus</h2>
+  <div class="news-grid"><article class="news-card">
+                <div class="news-thumb"><span>Umum</span></div>
+                <div class="news-body">
+                    <div class="news-date">2026-12-14 04:08:13</div>
+                    <h3><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h3>
+                    <p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
+                </div>
+            </article></div>
+</section>
+<footer id="kontak">
+  <div class="foot-grid">
+    <div><h4>Universitas Nusantara</h4><p style="font-size:.9rem;margin:0">Jl. Pendidikan Raya No. 10, Kampus Terpadu Nusantara. Melayani pendidikan tinggi berkualitas sejak 1988.</p></div>
+    <div><h4>Akademik</h4><a href="#fakultas">Program Sarjana</a><a href="#fakultas">Pascasarjana</a><a href="#berita">Kalender Akademik</a></div>
+    <div><h4>Tautan</h4><a href="#berita">Berita Kampus</a><a href="#kontak">Hubungi Kami</a><a href="/templates">Ovideas Theme</a></div>
+  </div>
+</footer>
 </body>
 </html>

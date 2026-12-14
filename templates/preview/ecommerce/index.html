@@ -3,41 +3,54 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ovideas Commerce — Live Preview Toko Online Pro</title>
+<title>NusaMart — Toko Online Modern (E-Commerce Pro)</title>
 <style>
-  :root { --primary:#0E7DA7; --sky:#1FABE1; --yellow:#FFDB07; --dark:#0f172a; }
+  :root { --brand:#0f766e; --accent:#14b8a6; --dark:#0f172a; --muted:#475569; }
   *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:var(--dark)}
-  .topbar{background:var(--dark);color:#fff;font-size:.82rem;padding:.55rem 1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
-  .topbar a{color:var(--yellow);text-decoration:none;font-weight:700}
-  header{background:#fff;border-bottom:1px solid #e2e8f0;padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center}
-  .wrap{max-width:1060px;margin:2rem auto;padding:0 1.5rem}
-  .cat-pill{display:inline-block;background:#e0f2fe;color:var(--primary);padding:.2rem .7rem;border-radius:999px;font-size:.8rem;font-weight:700;margin-right:.35rem}
+  .wp-preview-bar{background:#111827;color:#e5e7eb;font-size:.8rem;padding:.5rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  .wp-preview-bar a{color:#facc15;text-decoration:none;font-weight:700}
+  .promo-top{background:var(--brand);color:#fff;text-align:center;font-size:.82rem;padding:.4rem;font-weight:600}
+  header{background:#fff;border-bottom:1px solid #e2e8f0;padding:1rem 1.5rem}
+  .head-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+  .store-nav{display:flex;gap:1.15rem;font-size:.9rem;font-weight:600;color:var(--muted)}
+  .hero-store{max-width:1160px;margin:1.5rem auto 0;padding:0 1.5rem}
+  .hero-box{background:linear-gradient(120deg,#0f766e,#0d9488);color:#fff;border-radius:16px;padding:2.5rem 2rem}
+  .wrap{max-width:1160px;margin:2rem auto;padding:0 1.5rem}
+  .cat-pill{display:inline-block;background:#ccfbf1;color:var(--brand);padding:.25rem .75rem;border-radius:999px;font-size:.8rem;font-weight:700;margin-right:.35rem}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.25rem;margin-top:1rem}
   .prod{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem}
-  .thumb{height:130px;border-radius:8px;background:linear-gradient(135deg,#e0f2fe,#bae6fd);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--primary);margin-bottom:1rem}
-  .price{font-size:1.1rem;font-weight:800;color:var(--primary);margin:.4rem 0}
-  .btn{display:block;text-align:center;background:var(--primary);color:#fff;padding:.6rem;border-radius:8px;text-decoration:none;font-weight:600}
+  .thumb{height:140px;border-radius:8px;background:linear-gradient(135deg,#ccfbf1,#99f6e4);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--brand);margin-bottom:1rem}
+  .price{font-size:1.1rem;font-weight:800;color:var(--brand);margin:.4rem 0}
+  .btn{display:block;text-align:center;background:var(--brand);color:#fff;padding:.65rem;border-radius:8px;text-decoration:none;font-weight:700}
+  footer{background:#0f172a;color:#cbd5e1;padding:2.5rem 1.5rem;margin-top:3.5rem;font-size:.88rem}
+  .foot-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 </style>
 </head>
 <body>
-<div class="topbar">
-  <span>Live Preview Dinamis: <strong>Ovideas Commerce (Pro — Keranjang &amp; Checkout Aktif)</strong></span>
-  <div><a href="/templates/license/ecommerce">Beli Lisensi Pro</a> &middot; <a href="/templates">&larr; Direktori</a></div>
+<div class="wp-preview-bar">
+  <span>Preview Tema: <strong>Ovideas Commerce (Pro &mdash; Keranjang &amp; Checkout Aktif)</strong></span>
+  <div><a href="/templates/license/ecommerce">Beli Lisensi Pro</a> &middot; <a href="/templates">&larr; Kembali</a></div>
 </div>
+<div class="promo-top">Gratis Ongkir ke Seluruh Indonesia untuk Pembelian Hari Ini</div>
 <header>
-  <strong style="font-size:1.25rem;color:var(--primary)">Ovideas Store</strong>
-  <span id="cart-badge" style="font-weight:700;color:var(--primary)">Keranjang (0 item &bull; Rp 0)</span>
+  <div class="head-inner">
+    <strong style="font-size:1.35rem;color:var(--brand)">NusaMart</strong>
+    <div class="store-nav"><span>Katalog</span><span>Promo</span><span>Lacak Pesanan</span></div>
+    <span id="cart-badge" style="font-weight:800;color:var(--brand)">Keranjang (0 item &bull; Rp 0)</span>
+  </div>
 </header>
+<div class="hero-store"><div class="hero-box"><h1 style="margin:0 0 .5rem">Belanja Produk Digital &amp; Fisik Lebih Cepat</h1><p style="margin:0;opacity:.92">Etalase toko online responsif dengan keranjang belanja interaktif dan checkout instan.</p></div></div>
 <main class="wrap">
-  <h2>Katalog Produk Dinamis</h2>
+  <h2>Katalog Produk Unggulan</h2>
   <div><span class="cat-pill">Umum</span></div>
   <div class="grid"><div class="prod">
                 <div class="thumb">PRODUK #1</div>
                 <strong>Selamat Datang di Ovideas</strong>
                 <div class="price">Rp 150000</div>
-                <button type="button" class="btn" style="width:100%;border:none;cursor:pointer" onclick="addCart('Selamat Datang di Ovideas', 150000)">+ Keranjang</button>
+                <button type="button" class="btn" style="width:100%;border:none;cursor:pointer" onclick="addCart('Selamat Datang di Ovideas', 150000)">+ Tambah ke Keranjang</button>
             </div></div>
 </main>
+<footer><div class="foot-inner"><strong>NusaMart Official Store</strong><span>Pembayaran Aman &bull; Pengiriman Nasional &bull; Bantuan Pelanggan</span></div></footer>
 <script>
 let count = 0, total = 0;
 function addCart(name, price) {

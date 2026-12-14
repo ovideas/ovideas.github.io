@@ -3,40 +3,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jurnal Riset Nusantara — Live Preview Ovideas OJS Pro</title>
+<title>Jurnal Teknologi &amp; Sistem Informasi (JTSI) — OJS Pro</title>
 <style>
-  :root { --primary:#0E7DA7; --sky:#1FABE1; --yellow:#FFDB07; --dark:#0f172a; --muted:#475569; }
-  *{box-sizing:border-box} body{margin:0;font-family:Georgia,serif;background:#f8fafc;color:var(--dark);line-height:1.7}
-  .topbar{font-family:system-ui,sans-serif;background:var(--dark);color:#fff;font-size:.82rem;padding:.55rem 1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
-  .topbar a{color:var(--yellow);text-decoration:none;font-weight:700}
-  header{background:#fff;border-bottom:1px solid #cbd5e1;padding:1.5rem;font-family:system-ui,sans-serif}
-  .wrap{max-width:960px;margin:2rem auto;padding:0 1.5rem}
+  :root { --teal:#0f5257; --accent:#0e7da7; --dark:#0f172a; --muted:#475569; --bg:#f8fafc; }
+  *{box-sizing:border-box} body{margin:0;font-family:Georgia,serif;background:var(--bg);color:var(--dark);line-height:1.7}
+  .wp-preview-bar{font-family:system-ui,sans-serif;background:#111827;color:#e5e7eb;font-size:.8rem;padding:.5rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  .wp-preview-bar a{color:#facc15;text-decoration:none;font-weight:700}
+  header{background:var(--teal);color:#fff;padding:2rem 1.5rem}
+  .head-inner{max-width:1120px;margin:0 auto}
+  .ojs-nav{background:#0a3a3e;font-family:system-ui,sans-serif}
+  .ojs-nav .inner{max-width:1120px;margin:0 auto;padding:.65rem 1.5rem;display:flex;gap:1.25rem;flex-wrap:wrap}
+  .ojs-nav a{color:#e2e8f0;text-decoration:none;font-size:.88rem;font-weight:600}
+  .wrap{max-width:1120px;margin:2rem auto;padding:0 1.5rem;display:grid;grid-template-columns:2.2fr 1fr;gap:1.75rem}
+  @media(max-width:860px){.wrap{grid-template-columns:1fr}}
   .pro-search{font-family:system-ui,sans-serif;width:100%;padding:.7rem 1rem;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:1.25rem;font-size:.95rem}
-  .issue{background:#fff;border:1px solid #cbd5e1;border-left:5px solid var(--primary);border-radius:8px;padding:1.5rem;margin-bottom:1.25rem}
-  .doi{font-family:monospace;font-size:.85rem;color:var(--primary)}
-  .btn{font-family:system-ui,sans-serif;display:inline-block;background:var(--primary);color:#fff;padding:.45rem .9rem;border-radius:6px;text-decoration:none;font-size:.85rem;font-weight:600;margin-top:.5rem;margin-right:.4rem}
+  .issue{background:#fff;border:1px solid #cbd5e1;border-left:5px solid var(--teal);border-radius:8px;padding:1.4rem;margin-bottom:1.15rem}
+  .issue h3{margin:0 0 .3rem} .issue h3 a{color:var(--teal);text-decoration:none}
+  .authors{font-size:.9rem;color:var(--muted)} .doi{font-family:monospace;font-size:.83rem;color:var(--accent)}
+  .btn{font-family:system-ui,sans-serif;display:inline-block;background:var(--teal);color:#fff;padding:.45rem .9rem;border-radius:6px;text-decoration:none;font-size:.84rem;font-weight:600;margin-top:.5rem;margin-right:.4rem;border:none;cursor:pointer}
+  .btn-sec{background:#475569}
+  .ojs-side{font-family:system-ui,sans-serif;display:flex;flex-direction:column;gap:1rem}
+  .side-box{background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:1.2rem}
+  .side-box h4{margin:0 0 .6rem;color:var(--teal)}
+  footer{font-family:system-ui,sans-serif;background:var(--teal);color:#cbd5e1;padding:2rem 1.5rem;margin-top:3rem;font-size:.88rem}
+  .foot-inner{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 </style>
 </head>
 <body>
-<div class="topbar">
-  <span>Live Preview Dinamis: <strong>Ovideas OJS Journal (Pro — Fitur Lengkap)</strong></span>
-  <div><a href="/templates/license/ojs">Beli Lisensi Pro</a> &middot; <a href="/templates">&larr; Direktori</a></div>
+<div class="wp-preview-bar">
+  <span>Preview Tema: <strong>Ovideas OJS Journal (Pro &mdash; Fitur Lengkap Aktif)</strong></span>
+  <div><a href="/templates/license/ojs">Beli Lisensi Pro</a> &middot; <a href="/templates">&larr; Kembali</a></div>
 </div>
 <header>
-  <h1 style="margin:0;color:var(--primary)">Jurnal Teknologi &amp; Sistem Informasi (JTSI)</h1>
-  <p style="margin:.25rem 0 0;color:var(--muted)">e-ISSN: 2987-1024 &bull; 1 Bidang Ilmu &bull; Pencarian Real-time &amp; Generator Sitasi BibTeX Aktif</p>
+  <div class="head-inner">
+    <h1 style="margin:0;font-size:1.75rem">Jurnal Teknologi &amp; Sistem Informasi (JTSI)</h1>
+    <p style="margin:.3rem 0 0;opacity:.9;font-family:system-ui,sans-serif;font-size:.9rem">e-ISSN: 2987-1024 &bull; p-ISSN: 2987-1016 &bull; 1 Bidang Fokus &bull; Terbitan Vol. 4 No. 2 (2026)</p>
+  </div>
 </header>
+<div class="ojs-nav"><nav class="inner"><a href="#">Current Issue</a><a href="#">Archives</a><a href="#">Editorial Team</a><a href="#">Author Guidelines</a><a href="#">Indexing</a></nav></div>
 <main class="wrap">
-  <input type="search" class="pro-search" placeholder="Cari artikel jurnal berdasarkan judul (Fitur Pro)..." oninput="filterIssues(this.value)">
-  <div class="issue" data-title="selamat datang di ovideas">
-                <h3 style="margin:0 0 .35rem"><a href="/post/selamat-datang-di-ovideas" style="color:#0f172a;text-decoration:none">Selamat Datang di Ovideas</a></h3>
-                <div style="color:var(--muted);font-size:.92rem">admin &mdash; Vol. 4 No. 2 (2026)</div>
+  <div>
+    <input type="search" class="pro-search" placeholder="Cari artikel jurnal berdasarkan judul (Fitur Pro)..." oninput="filterIssues(this.value)">
+    <div class="issue" data-title="selamat datang di ovideas">
+                <h3><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h3>
+                <div class="authors">admin &mdash; Vol. 4 No. 2 (2026)</div>
                 <div class="doi">DOI: 10.5555/jtsi.2026.04.02.001</div>
                 <p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
-                <a class="btn" href="/post/selamat-datang-di-ovideas">Baca Full Text</a>
-                <button type="button" class="btn" style="background:#475569;border:none;cursor:pointer" onclick="alert('@article{ovideas1,\n  title={Selamat Datang di Ovideas},\n  author={admin},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                <a class="btn" href="/post/selamat-datang-di-ovideas">PDF / Full Text</a>
+                <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas1,\n  title={Selamat Datang di Ovideas},\n  author={admin},\n  year={2026}\n}')">Cite (BibTeX)</button>
             </div>
+  </div>
+  <aside class="ojs-side">
+    <div class="side-box">
+      <h4>Submit Manuscript</h4>
+      <p style="font-size:.88rem;color:var(--muted);margin:0 0 .85rem">Kirimkan naskah riset orisinal Anda untuk edisi berikutnya.</p>
+      <a href="/templates/license/ojs" class="btn" style="display:block;text-align:center">Make a Submission</a>
+    </div>
+    <div class="side-box">
+      <h4>Indexed By</h4>
+      <p style="font-size:.88rem;color:var(--muted);margin:0">Google Scholar &bull; SINTA 2 &bull; Crossref DOI &bull; Garuda Kemdikbud</p>
+    </div>
+  </aside>
 </main>
+<footer><div class="foot-inner"><span>Diterbitkan oleh Lembaga Penerbitan Riset Nusantara</span><span>OJS Journal Pro Theme</span></div></footer>
 <script>
 function filterIssues(q) {
   q = q.trim().toLowerCase();
