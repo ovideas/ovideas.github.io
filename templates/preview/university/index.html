@@ -3,51 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Universitas Nusantara — Template Ovideas University</title>
+<title>Universitas Nusantara — Live Preview Ovideas University (Free)</title>
 <style>
   :root { --primary:#0E7DA7; --sky:#1FABE1; --gold:#FFDB07; --dark:#0f172a; --muted:#475569; --bg:#f8fafc; }
   *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;color:var(--dark);background:var(--bg);line-height:1.6}
-  .topbar{background:var(--dark);color:#fff;font-size:.82rem;padding:.45rem 1.5rem;display:flex;justify-content:space-between;align-items:center}
-  .topbar a{color:var(--gold);text-decoration:none;font-weight:600}
+  .topbar{background:var(--dark);color:#fff;font-size:.82rem;padding:.55rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+  .topbar a{color:var(--gold);text-decoration:none;font-weight:700}
+  .free-notice{background:#fef9c3;color:#854d0e;padding:.55rem 1.5rem;font-size:.85rem;text-align:center;font-weight:600;border-bottom:1px solid #fde047}
   header{background:#fff;border-bottom:1px solid #e2e8f0;padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
   .brand{font-weight:800;font-size:1.25rem;color:var(--primary)}
   nav a{margin-left:1.2rem;text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem}
-  .hero{background:linear-gradient(135deg,var(--primary),#084c66);color:#fff;padding:4rem 1.5rem;text-align:center}
-  .hero h1{font-size:2.4rem;margin:0 0 .75rem} .hero p{max-width:650px;margin:0 auto 1.5rem;opacity:.92}
+  .hero{background:linear-gradient(135deg,var(--primary),#084c66);color:#fff;padding:3.5rem 1.5rem;text-align:center}
+  .hero h1{font-size:2.3rem;margin:0 0 .75rem} .hero p{max-width:650px;margin:0 auto 1.5rem;opacity:.92}
   .cta{display:inline-block;background:var(--gold);color:var(--dark);padding:.75rem 1.4rem;border-radius:8px;font-weight:700;text-decoration:none}
   .wrap{max-width:1060px;margin:2.5rem auto;padding:0 1.5rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
   .card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.4rem}
-  .card h3{margin:.2rem 0 .5rem;color:var(--primary)}
-  footer{background:var(--dark);color:#cbd5e1;text-align:center;padding:2rem 1.5rem;margin-top:3rem;font-size:.9rem}
+  .card h3{margin:.4rem 0 .5rem} .card h3 a{color:var(--primary);text-decoration:none}
+  .tag{display:inline-block;background:#e0f2fe;color:var(--primary);font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:999px}
+  footer{background:var(--dark);color:#cbd5e1;text-align:center;padding:1.8rem 1.5rem;margin-top:3rem;font-size:.88rem}
 </style>
 </head>
 <body>
 <div class="topbar">
-  <span>Live Preview: Template <strong>Ovideas University</strong> (Gratis)</span>
-  <a href="/templates">&larr; Kembali ke Direktori Template</a>
+  <span>Live Preview Dinamis: <strong>Ovideas University (Versi Gratis)</strong></span>
+  <div><a href="/templates/download/university">Download ZIP</a> &middot; <a href="/templates">&larr; Direktori</a></div>
 </div>
+<div class="free-notice">Mode Gratis: Menampilkan maksimal 3 berita terbaru &amp; 3 kategori dari database. Fitur pencarian PMB &amp; direktori dosen tersedia di versi Pro.</div>
 <header>
   <div class="brand">Universitas Nusantara</div>
-  <nav>
-    <a href="#fakultas">Fakultas</a>
-    <a href="#berita">Berita Kampus</a>
-    <a href="#pmb">Pendaftaran PMB</a>
-  </nav>
+  <nav><a href="/category/umum">Umum</a></nav>
 </header>
 <section class="hero">
   <h1>Mencetak Inovator Masa Depan</h1>
-  <p>Portal resmi Universitas Nusantara berbasis Ovideas CMS: cepat diakses ribuan mahasiswa, aman, dan terintegrasi dengan pengumuman akademik.</p>
-  <a class="cta" href="#pmb">Daftar Mahasiswa Baru 2027</a>
+  <p>Portal resmi Universitas Nusantara yang terhubung langsung dengan database artikel &amp; pengumuman akademik Ovideas.</p>
+  <a class="cta" href="#berita">Lihat Pengumuman Akademik</a>
 </section>
-<main class="wrap" id="fakultas">
-  <h2>Fakultas &amp; Program Unggulan</h2>
-  <div class="grid">
-    <div class="card"><h3>Fakultas Teknik &amp; Informatika</h3><p>Rekayasa Perangkat Lunak, Sistem Informasi, dan Kecerdasan Buatan.</p></div>
-    <div class="card"><h3>Fakultas Ekonomi &amp; Bisnis</h3><p>Manajemen Digital, Akuntansi Publik, dan Kewirausahaan Teknologi.</p></div>
-    <div class="card"><h3>Fakultas Ilmu Pendidikan</h3><p>Teknologi Pembelajaran, Kurikulum Modern, dan Riset Pedagogi.</p></div>
-  </div>
+<main class="wrap" id="berita">
+  <h2>Berita &amp; Pengumuman Kampus (Dinamis)</h2>
+  <div class="grid"><article class="card"><span class="tag">Umum</span><h3><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h3><p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p></article></div>
 </main>
-<footer>Universitas Nusantara &mdash; Ditenagai oleh Ovideas CMS</footer>
+<footer>Universitas Nusantara &mdash; Ovideas University Free Edition</footer>
 </body>
 </html>

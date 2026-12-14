@@ -3,46 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ovideas News — Template Portal Berita</title>
+<title>Ovideas News — Live Preview Portal Berita (Free)</title>
 <style>
   :root { --primary:#0E7DA7; --sky:#1FABE1; --yellow:#FFDB07; --dark:#0f172a; --muted:#475569; }
   *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f1f5f9;color:var(--dark);line-height:1.6}
-  .topbar{background:var(--dark);color:#fff;font-size:.82rem;padding:.45rem 1.5rem;display:flex;justify-content:space-between}
-  .topbar a{color:var(--yellow);text-decoration:none;font-weight:600}
-  header{background:#fff;border-bottom:3px solid var(--primary);padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center}
+  .topbar{background:var(--dark);color:#fff;font-size:.82rem;padding:.55rem 1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+  .topbar a{color:var(--yellow);text-decoration:none;font-weight:700}
+  .free-notice{background:#fef9c3;color:#854d0e;padding:.5rem 1.5rem;font-size:.85rem;text-align:center;font-weight:600}
+  header{background:#fff;border-bottom:3px solid var(--primary);padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+  header a{color:var(--muted);text-decoration:none;font-weight:600}
   .logo{font-size:1.5rem;font-weight:900;color:var(--primary);letter-spacing:-.03em}
   .ticker{background:var(--primary);color:#fff;padding:.5rem 1.5rem;font-size:.88rem;font-weight:600}
   .wrap{max-width:1080px;margin:1.75rem auto;padding:0 1.5rem;display:grid;grid-template-columns:2fr 1fr;gap:1.5rem}
   @media(max-width:768px){.wrap{grid-template-columns:1fr}}
   .headline{background:#fff;border-radius:12px;padding:1.75rem;border:1px solid #e2e8f0}
+  .headline h1 a{color:var(--dark);text-decoration:none}
   .tag{display:inline-block;background:var(--yellow);color:var(--dark);font-weight:700;font-size:.75rem;padding:.2rem .6rem;border-radius:999px}
   .side{background:#fff;border-radius:12px;padding:1.25rem;border:1px solid #e2e8f0}
-  .side li{padding:.6rem 0;border-bottom:1px solid #e2e8f0}
+  .side li{padding:.6rem 0;border-bottom:1px solid #e2e8f0} .side a{color:var(--dark);text-decoration:none;font-weight:600}
 </style>
 </head>
 <body>
 <div class="topbar">
-  <span>Live Preview: Template <strong>Ovideas News</strong> (Gratis)</span>
-  <a href="/templates">&larr; Kembali ke Direktori Template</a>
+  <span>Live Preview Dinamis: <strong>Ovideas News (Versi Gratis)</strong></span>
+  <div><a href="/templates/download/news">Download ZIP</a> &middot; <a href="/templates">&larr; Direktori</a></div>
 </div>
+<div class="free-notice">Mode Gratis: Maksimal 3 berita tampil di sidebar, tanpa widget iklan &amp; breaking-news otomatis.</div>
 <header>
   <div class="logo">WARTATEK.ID</div>
-  <div>Nasional &middot; Teknologi &middot; Ekonomi &middot; Opini</div>
+  <div><a href="/category/umum">Umum</a></div>
 </header>
-<div class="ticker">BREAKING: Portal berita modern dengan arsitektur berkecepatan tinggi, siap melayani ribuan pembaca secara bersamaan.</div>
+<div class="ticker">TERBARU: Selamat Datang di Ovideas</div>
 <main class="wrap">
   <article class="headline">
-    <span class="tag">TEKNOLOGI</span>
-    <h1>Transformasi Media Digital Menuju Arsitektur Ultra-Ringan</h1>
-    <p>Redaksi modern mulai beralih dari tumpukan PHP lawas ke binary Rust tunggal yang tahan lonjakan trafik berita viral tanpa biaya server membengkak.</p>
+    <span class="tag">HEADLINE</span>
+    <h1><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h1>
+    <p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
   </article>
   <aside class="side">
-    <h3 style="margin-top:0;color:var(--primary)">Terpopuler</h3>
-    <ul style="list-style:none;padding:0;margin:0">
-      <li>1. Panduan Migrasi Portal Berita ke Ovideas</li>
-      <li>2. Optimasi SEO Sitemap XML Otomatis</li>
-      <li>3. Keamanan Tanpa Plugin Pihak Ketiga</li>
-    </ul>
+    <h3 style="margin-top:0;color:var(--primary)">Berita Terbaru (Limit 3)</h3>
+    <ul style="list-style:none;padding:0;margin:0"><li>1. <a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></li></ul>
   </aside>
 </main>
 </body>
