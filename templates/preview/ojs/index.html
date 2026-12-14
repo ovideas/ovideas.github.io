@@ -14,26 +14,28 @@
   .hero-ojs{position:relative;color:#fff;overflow:hidden}
   .hero-ojs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
   .hero-ojs .overlay{position:absolute;inset:0;background:linear-gradient(120deg,rgba(15,82,87,.95),rgba(10,58,62,.85));z-index:1}
-  .head-inner{position:relative;z-index:2;max-width:1160px;margin:0 auto;padding:2.75rem 1.5rem}
+  .head-inner{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:2.5rem 1.5rem}
   .head-inner h1{font-family:'Merriweather',Georgia,serif;margin:0;font-size:1.95rem}
   .ojs-nav{background:#0a3a3e}
-  .ojs-nav .inner{max-width:1160px;margin:0 auto;padding:.7rem 1.5rem;display:flex;gap:1.35rem;flex-wrap:wrap}
-  .ojs-nav a{color:#e2e8f0;text-decoration:none;font-size:.88rem;font-weight:700}
-  .wrap{max-width:1160px;margin:2rem auto;padding:0 1.5rem;display:grid;grid-template-columns:2.2fr 1fr;gap:1.75rem}
+  .ojs-nav .inner{max-width:1180px;margin:0 auto;padding:.7rem 1.5rem;display:flex;gap:1.25rem;flex-wrap:wrap}
+  .ojs-nav a{color:#e2e8f0;text-decoration:none;font-size:.86rem;font-weight:700}
+  .wrap{max-width:1180px;margin:2rem auto;padding:0 1.5rem;display:grid;grid-template-columns:2.2fr 1fr;gap:1.75rem}
   @media(max-width:860px){.wrap{grid-template-columns:1fr}}
   .pro-search{width:100%;padding:.75rem 1rem;border:1px solid #cbd5e1;border-radius:10px;margin-bottom:1.25rem;font-size:.95rem;background:#fff}
-  .issue{background:#fff;border:1px solid #e2e8f0;border-left:5px solid var(--teal);border-radius:12px;padding:1.5rem;margin-bottom:1.15rem;box-shadow:0 2px 10px -4px rgba(15,23,42,.06)}
+  .issue{background:#fff;border:1px solid #e2e8f0;border-left:5px solid var(--teal);border-radius:12px;padding:1.45rem;margin-bottom:1.15rem}
   .issue-top{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted);margin-bottom:.4rem}
   .badge-ojs{background:#ccfbf1;color:var(--teal);padding:.15rem .55rem;border-radius:999px;font-weight:700}
-  .issue h3{margin:0 0 .35rem;font-family:'Merriweather',Georgia,serif;font-size:1.15rem} .issue h3 a{color:var(--teal);text-decoration:none}
+  .issue h3{margin:0 0 .35rem;font-family:'Merriweather',Georgia,serif;font-size:1.12rem} .issue h3 a{color:var(--teal);text-decoration:none}
   .authors{font-size:.88rem;color:var(--muted)} .doi{font-family:monospace;font-size:.82rem;color:var(--accent);margin:.25rem 0}
-  .btn{display:inline-block;background:var(--teal);color:#fff;padding:.5rem .95rem;border-radius:8px;text-decoration:none;font-size:.84rem;font-weight:700;margin-top:.5rem;margin-right:.4rem;border:none;cursor:pointer}
+  .abstract-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:.85rem;margin-top:.65rem;font-size:.88rem;color:var(--muted)}
+  .btn{display:inline-block;background:var(--teal);color:#fff;padding:.45rem .9rem;border-radius:8px;text-decoration:none;font-size:.82rem;font-weight:700;margin-right:.35rem;border:none;cursor:pointer}
   .btn-sec{background:#475569}
-  .ojs-side{display:flex;flex-direction:column;gap:1.15rem}
-  .side-box{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.3rem}
-  .side-box h4{margin:0 0 .6rem;color:var(--teal)}
+  .ojs-side{display:flex;flex-direction:column;gap:1.1rem}
+  .side-box{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem}
+  .side-box h4{margin:0 0 .6rem;color:var(--teal);border-bottom:2px solid #e2e8f0;padding-bottom:.4rem}
+  .tool-pill{display:inline-block;background:#f1f5f9;padding:.25rem .6rem;border-radius:6px;font-size:.78rem;font-weight:700;margin:.2rem .2rem 0 0;color:var(--dark)}
   footer{background:var(--teal);color:#cbd5e1;padding:2.5rem 1.5rem;margin-top:3rem;font-size:.88rem}
-  .foot-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+  .foot-inner{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 </style>
 </head>
 <body>
@@ -46,67 +48,87 @@
   <div class="overlay"></div>
   <div class="head-inner">
     <h1>Jurnal Teknologi &amp; Sistem Informasi (JTSI)</h1>
-    <p style="margin:.4rem 0 0;opacity:.92;font-size:.92rem">e-ISSN: 2987-1024 &bull; p-ISSN: 2987-1016 &bull; 1 Bidang Fokus &bull; Terbitan Vol. 4 No. 2 (2026)</p>
+    <p style="margin:.4rem 0 0;opacity:.92;font-size:.92rem">Terakreditasi SINTA 2 &bull; e-ISSN: 2987-1024 &bull; p-ISSN: 2987-1016 &bull; 1 Bidang Fokus &bull; Vol. 4 No. 2 (2026)</p>
   </div>
 </header>
-<div class="ojs-nav"><nav class="inner"><a href="#">Current Issue</a><a href="#">Archives</a><a href="#">Editorial Team</a><a href="#">Author Guidelines</a><a href="#">Indexing</a></nav></div>
+<div class="ojs-nav"><nav class="inner"><a href="#">Current</a><a href="#">Archives</a><a href="#">Editorial Team</a><a href="#">Reviewers</a><a href="#">Author Guidelines</a><a href="#">Focus &amp; Scope</a><a href="#">Publication Ethics</a></nav></div>
 <main class="wrap">
   <div>
     <input type="search" class="pro-search" placeholder="Cari artikel jurnal berdasarkan judul (Fitur Pro)..." oninput="filterIssues(this.value)">
     <div class="issue" data-title="selamat datang di ovideas">
-                <div class="issue-top"><span class="badge-ojs">Umum</span> <span>2026-12-14 04:08:13</span></div>
+                <div class="issue-top"><span class="badge-ojs">Umum</span> <span>2026-12-14 04:08:13 &bull; Hal. 1-12</span></div>
                 <h3><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h3>
                 <div class="authors">Tim Peneliti Nusantara &mdash; Vol. 4 No. 2 (2026)</div>
-                <div class="doi">DOI: 10.5555/jtsi.2026.04.02.001</div>
-                <p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
-                <a class="btn" href="/post/selamat-datang-di-ovideas">PDF / Full Text</a>
-                <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas1,\n  title={Selamat Datang di Ovideas},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                <div class="doi">DOI: https://doi.org/10.5555/jtsi.2026.04.02.001</div>
+                <div id="abs-1" class="abstract-box" style="display:none">Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</div>
+                <div style="margin-top:.65rem">
+                  <button type="button" class="btn btn-sec" onclick="toggleAbs(1)">Lihat Abstrak</button>
+                  <a class="btn" href="/post/selamat-datang-di-ovideas">PDF / Full Text</a>
+                  <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas1,\n  title={Selamat Datang di Ovideas},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                </div>
             </div><div class="issue" data-title="optimasi latensi server-side rendering pada portal akademik bertrafik tinggi">
-                <div class="issue-top"><span class="badge-ojs">Sistem Informasi</span> <span>14 Des 2026</span></div>
+                <div class="issue-top"><span class="badge-ojs">Sistem Informasi</span> <span>14 Des 2026 &bull; Hal. 13-24</span></div>
                 <h3><a href="#">Optimasi Latensi Server-Side Rendering pada Portal Akademik Bertrafik Tinggi</a></h3>
                 <div class="authors">Tim Peneliti Nusantara &mdash; Vol. 4 No. 2 (2026)</div>
-                <div class="doi">DOI: 10.5555/jtsi.2026.04.02.002</div>
-                <p>Penelitian ini mengevaluasi performa memori dan kecepatan respons halaman jurnal ilmiah menggunakan arsitektur modern.</p>
-                <a class="btn" href="#">PDF / Full Text</a>
-                <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas2,\n  title={Optimasi Latensi Server-Side Rendering pada Portal Akademik Bertrafik Tinggi},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                <div class="doi">DOI: https://doi.org/10.5555/jtsi.2026.04.02.002</div>
+                <div id="abs-2" class="abstract-box" style="display:none">Penelitian ini mengevaluasi performa memori dan kecepatan respons halaman jurnal ilmiah menggunakan arsitektur modern.</div>
+                <div style="margin-top:.65rem">
+                  <button type="button" class="btn btn-sec" onclick="toggleAbs(2)">Lihat Abstrak</button>
+                  <a class="btn" href="#">PDF / Full Text</a>
+                  <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas2,\n  title={Optimasi Latensi Server-Side Rendering pada Portal Akademik Bertrafik Tinggi},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                </div>
             </div><div class="issue" data-title="model klasifikasi sitasi otomatis berbasis pemrosesan bahasa alami">
-                <div class="issue-top"><span class="badge-ojs">Kecerdasan Buatan</span> <span>10 Des 2026</span></div>
+                <div class="issue-top"><span class="badge-ojs">Kecerdasan Buatan</span> <span>10 Des 2026 &bull; Hal. 25-36</span></div>
                 <h3><a href="#">Model Klasifikasi Sitasi Otomatis Berbasis Pemrosesan Bahasa Alami</a></h3>
                 <div class="authors">Tim Peneliti Nusantara &mdash; Vol. 4 No. 2 (2026)</div>
-                <div class="doi">DOI: 10.5555/jtsi.2026.04.02.003</div>
-                <p>Pendekatan transformer ringan untuk mengekstrak metadata referensi karya ilmiah berbahasa Indonesia secara akurat.</p>
-                <a class="btn" href="#">PDF / Full Text</a>
-                <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas3,\n  title={Model Klasifikasi Sitasi Otomatis Berbasis Pemrosesan Bahasa Alami},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                <div class="doi">DOI: https://doi.org/10.5555/jtsi.2026.04.02.003</div>
+                <div id="abs-3" class="abstract-box" style="display:none">Pendekatan transformer ringan untuk mengekstrak metadata referensi karya ilmiah berbahasa Indonesia secara akurat.</div>
+                <div style="margin-top:.65rem">
+                  <button type="button" class="btn btn-sec" onclick="toggleAbs(3)">Lihat Abstrak</button>
+                  <a class="btn" href="#">PDF / Full Text</a>
+                  <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas3,\n  title={Model Klasifikasi Sitasi Otomatis Berbasis Pemrosesan Bahasa Alami},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                </div>
             </div><div class="issue" data-title="integrasi standar metadata crossref doi dan indeksasi repositori kampus">
-                <div class="issue-top"><span class="badge-ojs">Perpustakaan Digital</span> <span>06 Des 2026</span></div>
+                <div class="issue-top"><span class="badge-ojs">Perpustakaan Digital</span> <span>06 Des 2026 &bull; Hal. 37-48</span></div>
                 <h3><a href="#">Integrasi Standar Metadata Crossref DOI dan Indeksasi Repositori Kampus</a></h3>
                 <div class="authors">Tim Peneliti Nusantara &mdash; Vol. 4 No. 2 (2026)</div>
-                <div class="doi">DOI: 10.5555/jtsi.2026.04.02.004</div>
-                <p>Analisis kompatibilitas protokol OAI-PMH untuk mempercepat visibilitas publikasi peneliti di tingkat global.</p>
-                <a class="btn" href="#">PDF / Full Text</a>
-                <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas4,\n  title={Integrasi Standar Metadata Crossref DOI dan Indeksasi Repositori Kampus},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                <div class="doi">DOI: https://doi.org/10.5555/jtsi.2026.04.02.004</div>
+                <div id="abs-4" class="abstract-box" style="display:none">Analisis kompatibilitas protokol OAI-PMH untuk mempercepat visibilitas publikasi peneliti di tingkat global.</div>
+                <div style="margin-top:.65rem">
+                  <button type="button" class="btn btn-sec" onclick="toggleAbs(4)">Lihat Abstrak</button>
+                  <a class="btn" href="#">PDF / Full Text</a>
+                  <button type="button" class="btn btn-sec" onclick="alert('@article{ovideas4,\n  title={Integrasi Standar Metadata Crossref DOI dan Indeksasi Repositori Kampus},\n  journal={JTSI},\n  year={2026}\n}')">Cite (BibTeX)</button>
+                </div>
             </div>
   </div>
   <aside class="ojs-side">
     <div class="side-box">
-      <img src="/static/previews/journal.jpg" alt="Cover Jurnal" style="width:100%;height:150px;object-fit:cover;border-radius:8px;margin-bottom:.85rem">
-      <h4>Submit Manuscript</h4>
-      <p style="font-size:.88rem;color:var(--muted);margin:0 0 .85rem">Kirimkan naskah riset orisinal Anda untuk edisi Vol. 5 No. 1.</p>
-      <a href="/templates/license/ojs" class="btn" style="display:block;text-align:center">Make a Submission</a>
+      <img src="/static/previews/journal.jpg" alt="Cover Jurnal" style="width:100%;height:145px;object-fit:cover;border-radius:8px;margin-bottom:.85rem">
+      <h4>Make a Submission</h4>
+      <p style="font-size:.86rem;color:var(--muted);margin:0 0 .85rem">Kirimkan naskah riset orisinal Anda untuk edisi Vol. 5 No. 1 (2027).</p>
+      <a href="/templates/license/ojs" class="btn" style="display:block;text-align:center;margin:0">Submit Manuscript</a>
     </div>
     <div class="side-box">
-      <h4>Indexed By</h4>
-      <p style="font-size:.88rem;color:var(--muted);margin:0">Google Scholar &bull; SINTA 2 &bull; Crossref DOI &bull; Garuda Kemdikbud</p>
+      <h4>Accreditation &amp; Indexing</h4>
+      <span class="tool-pill">SINTA 2</span><span class="tool-pill">Google Scholar</span><span class="tool-pill">Crossref DOI</span><span class="tool-pill">Garuda</span><span class="tool-pill">Dimensions</span>
+    </div>
+    <div class="side-box">
+      <h4>Recommended Tools</h4>
+      <span class="tool-pill">Mendeley</span><span class="tool-pill">Zotero</span><span class="tool-pill">Turnitin</span><span class="tool-pill">Grammarly</span>
     </div>
   </aside>
 </main>
-<footer><div class="foot-inner"><span>Diterbitkan oleh Lembaga Penerbitan Riset Nusantara</span><span>OJS Journal Pro Theme</span></div></footer>
+<footer><div class="foot-inner"><span>Diterbitkan oleh Lembaga Penerbitan Riset Nusantara &bull; Terindeks SINTA 2</span><span>OJS Journal Pro Theme</span></div></footer>
 <script>
 function filterIssues(q) {
   q = q.trim().toLowerCase();
   document.querySelectorAll('.issue').forEach(el => {
     el.style.display = el.dataset.title.includes(q) ? 'block' : 'none';
   });
+}
+function toggleAbs(n) {
+  var el = document.getElementById('abs-' + n);
+  el.style.display = el.style.display === 'none' ? 'block' : 'none';
 }
 </script>
 </body>

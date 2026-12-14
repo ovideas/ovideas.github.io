@@ -12,20 +12,23 @@
   .wp-preview-bar{background:#090d16;color:#e5e7eb;font-size:.8rem;padding:.55rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
   .wp-preview-bar a{color:#facc15;text-decoration:none;font-weight:700}
   .promo-top{background:var(--brand);color:#fff;text-align:center;font-size:.82rem;padding:.45rem;font-weight:700}
-  header{background:#fff;border-bottom:1px solid #e2e8f0;padding:1rem 1.5rem;position:sticky;top:0;z-index:20}
+  header{background:#fff;border-bottom:1px solid #e2e8f0;padding:.9rem 1.5rem;position:sticky;top:0;z-index:20}
   .head-inner{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
-  .store-nav{display:flex;gap:1.3rem;font-size:.9rem;font-weight:600;color:var(--muted)}
-  .hero-store{max-width:1180px;margin:1.75rem auto 0;padding:0 1.5rem}
-  .hero-box{position:relative;border-radius:18px;overflow:hidden;min-height:300px;display:flex;align-items:center;color:#fff}
+  .store-search{padding:.55rem .9rem;border:1px solid #cbd5e1;border-radius:10px;min-width:240px;font-size:.9rem}
+  .hero-store{max-width:1180px;margin:1.5rem auto 0;padding:0 1.5rem}
+  .hero-box{position:relative;border-radius:18px;overflow:hidden;min-height:280px;display:flex;align-items:center;color:#fff}
   .hero-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
   .hero-box .overlay{position:absolute;inset:0;background:linear-gradient(95deg,rgba(15,23,42,.88),rgba(15,118,110,.6));z-index:1}
   .hero-content{position:relative;z-index:2;padding:2.5rem}
-  .wrap{max-width:1180px;margin:2.25rem auto;padding:0 1.5rem}
-  .cat-pill{display:inline-block;background:#ccfbf1;color:var(--brand);padding:.25rem .75rem;border-radius:999px;font-size:.8rem;font-weight:700;margin-right:.35rem}
+  .trust-row{max-width:1180px;margin:1.25rem auto 0;padding:0 1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.85rem}
+  .trust-item{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:.85rem 1rem;font-size:.84rem;font-weight:700;color:var(--brand);text-align:center}
+  .wrap{max-width:1180px;margin:2rem auto;padding:0 1.5rem}
+  .filter-btn{background:#fff;border:1px solid #cbd5e1;padding:.4rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;cursor:pointer;margin-right:.35rem}
+  .filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;margin-top:1.15rem}
   .prod{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:1.15rem;box-shadow:0 4px 16px -8px rgba(15,23,42,.08)}
   .thumb{width:100%;height:175px;object-fit:cover;border-radius:10px;display:block;margin-bottom:.85rem}
-  .cat-badge{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);background:#ccfbf1;padding:.15rem .55rem;border-radius:999px;margin-bottom:.35rem}
+  .cat-badge{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand);background:#ccfbf1;padding:.15rem .55rem;border-radius:999px}
   .prod strong{display:block;font-size:1rem;line-height:1.35}
   .price{font-size:1.12rem;font-weight:800;color:var(--brand);margin:.45rem 0 .8rem}
   .btn{display:block;text-align:center;background:var(--brand);color:#fff;padding:.68rem;border-radius:10px;text-decoration:none;font-weight:700}
@@ -35,53 +38,95 @@
 </head>
 <body>
 <div class="wp-preview-bar">
-  <span>Preview Tema: <strong>Ovideas Commerce (Pro &mdash; Keranjang &amp; Checkout Aktif)</strong></span>
+  <span>Preview Tema: <strong>Ovideas Commerce (Pro &mdash; Filter, Search &amp; Keranjang Aktif)</strong></span>
   <div><a href="/templates/license/ecommerce">Beli Lisensi Pro</a> &middot; <a href="/templates">&larr; Kembali</a></div>
 </div>
-<div class="promo-top">Gratis Ongkir ke Seluruh Indonesia untuk Pembelian Hari Ini</div>
+<div class="promo-top">Gratis Ongkir ke Seluruh Indonesia &bull; Pembayaran QRIS &amp; Virtual Account</div>
 <header>
   <div class="head-inner">
     <strong style="font-size:1.35rem;color:var(--brand)">NusaMart</strong>
-    <div class="store-nav"><span>Katalog</span><span>Promo</span><span>Lacak Pesanan</span></div>
-    <span id="cart-badge" style="font-weight:800;color:var(--brand)">Keranjang (0 item &bull; Rp 0)</span>
+    <input type="search" class="store-search" placeholder="Cari produk..." oninput="searchStore(this.value)">
+    <button type="button" id="cart-badge" onclick="checkoutWA()" style="background:#ccfbf1;border:none;padding:.55rem .95rem;border-radius:10px;font-weight:800;color:var(--brand);cursor:pointer">Keranjang (0 item &bull; Rp 0)</button>
   </div>
 </header>
 <div class="hero-store"><div class="hero-box"><img src="/static/previews/store.jpg" alt="NusaMart Collection"><div class="overlay"></div><div class="hero-content"><h1 style="margin:0 0 .5rem;font-size:2.1rem">Koleksi Perangkat Modern &amp; Minimalis</h1><p style="margin:0;max-width:520px;opacity:.92">Etalase toko online berkecepatan tinggi dengan keranjang belanja interaktif dan checkout instan.</p></div></div></div>
+<div class="trust-row">
+  <div class="trust-item">Garansi Resmi 100%</div>
+  <div class="trust-item">Pembayaran QRIS &amp; VA</div>
+  <div class="trust-item">Pengiriman Seluruh Indonesia</div>
+  <div class="trust-item">Layanan Pelanggan 24 Jam</div>
+</div>
 <main class="wrap">
-  <h2>Katalog Produk Unggulan</h2>
-  <div><span class="cat-pill">Umum</span></div>
-  <div class="grid"><div class="prod">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem">
+    <h2 style="margin:0">Katalog Produk Unggulan</h2>
+    <div>
+      <button type="button" class="filter-btn active" onclick="filterCat('ALL', this)">Semua</button>
+      <button type="button" class="filter-btn" onclick="filterCat('Audio', this)">Audio</button>
+      <button type="button" class="filter-btn" onclick="filterCat('Wearable', this)">Wearable</button>
+      <button type="button" class="filter-btn" onclick="filterCat('Aksesoris', this)">Aksesoris</button>
+    </div>
+  </div>
+  <div class="grid"><div class="prod" data-cat="Audio" data-title="headphone wireless studio anc">
                 <img src="/static/previews/store.jpg" alt="Headphone Wireless Studio ANC" class="thumb">
-                <span class="cat-badge">Audio</span>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.35rem">
+                  <span class="cat-badge">Audio</span>
+                  <small style="color:#ca8a04;font-weight:700">★ 4.9 (128 terjual)</small>
+                </div>
                 <strong>Headphone Wireless Studio ANC</strong>
                 <div class="price">Rp 1450000</div>
                 <button type="button" class="btn" style="width:100%;border:none;cursor:pointer" onclick="addCart('Headphone Wireless Studio ANC', 1450000)">+ Tambah ke Keranjang</button>
-            </div><div class="prod">
+            </div><div class="prod" data-cat="Wearable" data-title="smartwatch titanium series 4">
                 <img src="/static/previews/store.jpg" alt="Smartwatch Titanium Series 4" class="thumb">
-                <span class="cat-badge">Wearable</span>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.35rem">
+                  <span class="cat-badge">Wearable</span>
+                  <small style="color:#ca8a04;font-weight:700">★ 4.8 (94 terjual)</small>
+                </div>
                 <strong>Smartwatch Titanium Series 4</strong>
                 <div class="price">Rp 2190000</div>
                 <button type="button" class="btn" style="width:100%;border:none;cursor:pointer" onclick="addCart('Smartwatch Titanium Series 4', 2190000)">+ Tambah ke Keranjang</button>
-            </div><div class="prod">
+            </div><div class="prod" data-cat="Aksesoris" data-title="wireless charging pad pro">
                 <img src="/static/previews/store.jpg" alt="Wireless Charging Pad Pro" class="thumb">
-                <span class="cat-badge">Aksesoris</span>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.35rem">
+                  <span class="cat-badge">Aksesoris</span>
+                  <small style="color:#ca8a04;font-weight:700">★ 4.9 (215 terjual)</small>
+                </div>
                 <strong>Wireless Charging Pad Pro</strong>
                 <div class="price">Rp 490000</div>
                 <button type="button" class="btn" style="width:100%;border:none;cursor:pointer" onclick="addCart('Wireless Charging Pad Pro', 490000)">+ Tambah ke Keranjang</button>
-            </div><div class="prod">
+            </div><div class="prod" data-cat="Audio" data-title="earbuds acoustic matte edition">
                 <img src="/static/previews/store.jpg" alt="Earbuds Acoustic Matte Edition" class="thumb">
-                <span class="cat-badge">Audio</span>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:.35rem">
+                  <span class="cat-badge">Audio</span>
+                  <small style="color:#ca8a04;font-weight:700">★ 4.7 (76 terjual)</small>
+                </div>
                 <strong>Earbuds Acoustic Matte Edition</strong>
                 <div class="price">Rp 890000</div>
                 <button type="button" class="btn" style="width:100%;border:none;cursor:pointer" onclick="addCart('Earbuds Acoustic Matte Edition', 890000)">+ Tambah ke Keranjang</button>
             </div></div>
 </main>
-<footer><div class="foot-inner"><strong>NusaMart Official Store</strong><span>Pembayaran Aman &bull; Pengiriman Nasional &bull; Bantuan Pelanggan</span></div></footer>
+<footer><div class="foot-inner"><strong>NusaMart Official Store</strong><span>Pembayaran QRIS &amp; Bank &bull; Pengiriman Nasional &bull; Bantuan Pelanggan</span></div></footer>
 <script>
 let count = 0, total = 0;
 function addCart(name, price) {
   count += 1; total += price;
-  document.getElementById('cart-badge').textContent = 'Keranjang (' + count + ' item • Rp ' + total.toLocaleString('id-ID') + ')';
+  document.getElementById('cart-badge').textContent = 'Keranjang (' + count + ' item • Rp ' + total.toLocaleString('id-ID') + ') — Checkout';
+}
+function filterCat(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.prod').forEach(el => {
+    el.style.display = (cat === 'ALL' || el.dataset.cat === cat) ? 'block' : 'none';
+  });
+}
+function searchStore(q) {
+  q = q.trim().toLowerCase();
+  document.querySelectorAll('.prod').forEach(el => {
+    el.style.display = el.dataset.title.includes(q) ? 'block' : 'none';
+  });
+}
+function checkoutWA() {
+  if (count === 0) { alert('Keranjang masih kosong. Klik + Tambah ke Keranjang terlebih dahulu.'); return; }
+  alert('Ringkasan Checkout: ' + count + ' produk, Total Rp ' + total.toLocaleString('id-ID') + '. Siap lanjut ke pembayaran QRIS / WhatsApp.');
 }
 </script>
 </body>
