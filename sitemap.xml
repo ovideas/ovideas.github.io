@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ovideas.github.io/</loc></url>
+  <url><loc>https://ovideas.github.io/templates</loc></url>
+  <url><loc>https://ovideas.github.io/plugins</loc></url>
+  <url><loc>https://ovideas.github.io/download</loc></url>
   <url><loc>https://ovideas.github.io/category/umum</loc></url>
   <url><loc>https://ovideas.github.io/page/tentang</loc><lastmod>2026-12-14T07:21:54</lastmod></url>
   <url><loc>https://ovideas.github.io/post/selamat-datang-di-ovideas</loc><lastmod>2026-12-14T04:08:13</lastmod></url>

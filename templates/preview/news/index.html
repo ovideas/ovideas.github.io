@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ovideas News — Template Portal Berita</title>
+<style>
+  :root { --primary:#0E7DA7; --sky:#1FABE1; --yellow:#FFDB07; --dark:#0f172a; --muted:#475569; }
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f1f5f9;color:var(--dark);line-height:1.6}
+  .topbar{background:var(--dark);color:#fff;font-size:.82rem;padding:.45rem 1.5rem;display:flex;justify-content:space-between}
+  .topbar a{color:var(--yellow);text-decoration:none;font-weight:600}
+  header{background:#fff;border-bottom:3px solid var(--primary);padding:1rem 1.5rem;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:1.5rem;font-weight:900;color:var(--primary);letter-spacing:-.03em}
+  .ticker{background:var(--primary);color:#fff;padding:.5rem 1.5rem;font-size:.88rem;font-weight:600}
+  .wrap{max-width:1080px;margin:1.75rem auto;padding:0 1.5rem;display:grid;grid-template-columns:2fr 1fr;gap:1.5rem}
+  @media(max-width:768px){.wrap{grid-template-columns:1fr}}
+  .headline{background:#fff;border-radius:12px;padding:1.75rem;border:1px solid #e2e8f0}
+  .tag{display:inline-block;background:var(--yellow);color:var(--dark);font-weight:700;font-size:.75rem;padding:.2rem .6rem;border-radius:999px}
+  .side{background:#fff;border-radius:12px;padding:1.25rem;border:1px solid #e2e8f0}
+  .side li{padding:.6rem 0;border-bottom:1px solid #e2e8f0}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span>Live Preview: Template <strong>Ovideas News</strong> (Gratis)</span>
+  <a href="/templates">&larr; Kembali ke Direktori Template</a>
+</div>
+<header>
+  <div class="logo">WARTATEK.ID</div>
+  <div>Nasional &middot; Teknologi &middot; Ekonomi &middot; Opini</div>
+</header>
+<div class="ticker">BREAKING: Portal berita berbasis Rust &amp; SQLite mampu melayani ribuan pembaca per detik dengan RAM di bawah 30 MB.</div>
+<main class="wrap">
+  <article class="headline">
+    <span class="tag">TEKNOLOGI</span>
+    <h1>Transformasi Media Digital Menuju Arsitektur Ultra-Ringan</h1>
+    <p>Redaksi modern mulai beralih dari tumpukan PHP lawas ke binary Rust tunggal yang tahan lonjakan trafik berita viral tanpa biaya server membengkak.</p>
+  </article>
+  <aside class="side">
+    <h3 style="margin-top:0;color:var(--primary)">Terpopuler</h3>
+    <ul style="list-style:none;padding:0;margin:0">
+      <li>1. Panduan Migrasi Portal Berita ke Ovideas</li>
+      <li>2. Optimasi SEO Sitemap XML Otomatis</li>
+      <li>3. Keamanan Tanpa Plugin Pihak Ketiga</li>
+    </ul>
+  </aside>
+</main>
+</body>
+</html>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portal CMS cepat, ringan, dan aman berbasis Rust &amp; SQLite.">
-    <title>Ovideas — Portal CMS Rust & SQLite</title>
+    <meta name="description" content="Ovideas — Platform CMS Rust + SQLite modern pengganti WordPress.">
+    <title>Ovideas — CMS Rust &amp; SQLite Modern Pengganti WordPress</title>
     <link rel="alternate" type="application/rss+xml" title="Ovideas RSS" href="/feed.xml">
     <link rel="stylesheet" href="/static/style.css">
 </head>
@@ -16,23 +16,290 @@
             </a>
             <nav>
                 <a href="/">Beranda</a>
+                <a href="/templates">Templates</a>
+                <a href="/plugins">Plugins</a>
+                <a href="/download">Download</a>
                 
                     <a href="/page/tentang">Tentang Ovideas</a>
                 
                 
-                <a href="/feed.xml">RSS</a>
+                <a href="/download" class="btn btn-nav">Unduh Ovideas</a>
             </nav>
         </div>
     </header>
 
     <main class="container">
         
-<section class="hero">
-    <h1>Ovideas</h1>
-    <p>Portal CMS cepat, ringan, dan aman dalam satu binary Rust + SQLite.</p>
+<section class="portal-hero">
+    <span class="pill">Rust + Axum + SQLite &bull; Single-Binary CMS</span>
+    <h1>Bangun Portal Web &amp; Publikasi Lebih Cepat dari WordPress</h1>
+    <p>Ovideas adalah CMS open-source berbasis Rust dalam satu file binary dan SQLite. Hemat RAM, bebas celah plugin PHP, siap self-host di server Anda atau diekspor ke GitHub Pages.</p>
+    <div class="hero-actions">
+        <a href="/download" class="btn">Unduh Ovideas Gratis</a>
+        <a href="/templates" class="btn btn-yellow">Jelajahi Template (Free &amp; Pro)</a>
+        <a href="https://github.com/ovideas/ovideas" target="_blank" rel="noopener" class="btn btn-secondary">Source di GitHub</a>
+    </div>
+    <div class="metrics-row">
+        <div class="metric-box">
+            <strong>~18 MB RAM</strong>
+            <span>Ringan di VPS termurah sekalipun</span>
+        </div>
+        <div class="metric-box">
+            <strong>&lt; 5 ms SSR</strong>
+            <span>Server-Side Rendering SEO-friendly</span>
+        </div>
+        <div class="metric-box">
+            <strong>0 Database Server</strong>
+            <span>1 file SQLite, backup cukup copy file</span>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-head">
+        <div>
+            <h2>Kenapa Pindah ke Ovideas?</h2>
+            <p>Arsitektur modern yang menyatukan kecepatan Rust dan kemudahan publikasi ala WordPress.</p>
+        </div>
+    </div>
+    <div class="grid-2">
+        <div class="card">
+            <div>
+                <span class="badge">Ovideas (Rust + SQLite)</span>
+                <h3 style="margin-top: 0.6rem;">1 Binary + 1 File Database</h3>
+                <ul class="feature-list">
+                    <li>Tidak perlu instal PHP, Nginx FPM, atau MySQL/MariaDB terpisah.</li>
+                    <li>Aman dari celah eksekusi skrip &amp; malware plugin pihak ketiga.</li>
+                    <li>Bisa berjalan dinamis di VPS maupun diekspor statis ke GitHub Pages.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card">
+            <div>
+                <span class="badge badge-draft">CMS Konvensional (PHP + MySQL)</span>
+                <h3 style="margin-top: 0.6rem;">Tumpukan Berat &amp; Rawan Konfigurasi</h3>
+                <ul class="feature-list">
+                    <li>Membutuhkan ratusan MB RAM bahkan saat trafik masih sepi.</li>
+                    <li>Sering rentan celah keamanan dari plugin dan tema pihak ketiga.</li>
+                    <li>Setup migrasi database dan server web lebih kompleks.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-head">
+        <div>
+            <h2>Template Siap Pakai (Free &amp; Pro)</h2>
+            <p>Pilih template University, Portal Berita, OJS Jurnal Ilmiah, hingga E-Commerce.</p>
+        </div>
+        <a href="/templates" class="btn btn-secondary">Lihat Semua Template &rarr;</a>
+    </div>
+    <div class="grid-2">
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">University</span>
+                    
+                        <span class="badge badge-free">Gratis (MIT)</span>
+                    
+                </div>
+                <h3>Ovideas University</h3>
+                <p style="color: var(--muted); margin: 0;">Template portal kampus, fakultas, program studi, berita akademik, dan informasi PMB.</p>
+                <ul class="feature-list">
+                    
+                        <li>Hero Kampus &amp; PMB</li>
+                    
+                        <li>Daftar Fakultas &amp; Prodi</li>
+                    
+                        <li>Agenda &amp; Pengumuman Akademik</li>
+                    
+                        <li>Responsif &amp; SEO-Ready</li>
+                    
+                </ul>
+            </div>
+            <div class="actions">
+                <a href="/templates/preview/university" class="btn btn-secondary" target="_blank">Live Preview</a>
+                
+                    
+                        <a href="/downloads/university.zip" class="btn">Download ZIP</a>
+                    
+                
+            </div>
+        </div>
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">News</span>
+                    
+                        <span class="badge badge-free">Gratis (MIT)</span>
+                    
+                </div>
+                <h3>Ovideas News</h3>
+                <p style="color: var(--muted); margin: 0;">Template portal berita &amp; media online berkecepatan tinggi dengan grid headline dan kategori.</p>
+                <ul class="feature-list">
+                    
+                        <li>Headline Berita Utama</li>
+                    
+                        <li>Grid Kategori &amp; Tag</li>
+                    
+                        <li>Sidebar Berita Populer</li>
+                    
+                        <li>Kecepatan SSR &lt; 5ms</li>
+                    
+                </ul>
+            </div>
+            <div class="actions">
+                <a href="/templates/preview/news" class="btn btn-secondary" target="_blank">Live Preview</a>
+                
+                    
+                        <a href="/downloads/news.zip" class="btn">Download ZIP</a>
+                    
+                
+            </div>
+        </div>
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">OJS</span>
+                    
+                        <span class="badge badge-pro">Rp 350.000 (Pro)</span>
+                    
+                </div>
+                <h3>Ovideas OJS Journal</h3>
+                <p style="color: var(--muted); margin: 0;">Template portal jurnal ilmiah ala OJS untuk penerbitan artikel riset, volume/issue, abstrak, dan DOI.</p>
+                <ul class="feature-list">
+                    
+                        <li>Arsip Volume &amp; Issue</li>
+                    
+                        <li>Halaman Abstrak &amp; Sitasi</li>
+                    
+                        <li>Metadata Google Scholar</li>
+                    
+                        <li>Alur Submit Naskah</li>
+                    
+                </ul>
+            </div>
+            <div class="actions">
+                <a href="/templates/preview/ojs" class="btn btn-secondary" target="_blank">Live Preview</a>
+                
+                    <a href="/templates/license/ojs" class="btn btn-yellow">Beli Lisensi Pro</a>
+                
+            </div>
+        </div>
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">E-Commerce</span>
+                    
+                        <span class="badge badge-pro">Rp 450.000 (Pro)</span>
+                    
+                </div>
+                <h3>Ovideas Commerce</h3>
+                <p style="color: var(--muted); margin: 0;">Template toko online modern dengan etalase produk, filter kategori, dan keranjang belanja.</p>
+                <ul class="feature-list">
+                    
+                        <li>Etalase Produk &amp; Harga</li>
+                    
+                        <li>Filter Kategori</li>
+                    
+                        <li>Keranjang Belanja Interaktif</li>
+                    
+                        <li>Checkout WhatsApp &amp; API</li>
+                    
+                </ul>
+            </div>
+            <div class="actions">
+                <a href="/templates/preview/ecommerce" class="btn btn-secondary" target="_blank">Live Preview</a>
+                
+                    <a href="/templates/license/ecommerce" class="btn btn-yellow">Beli Lisensi Pro</a>
+                
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-head">
+        <div>
+            <h2>Plugin &amp; Modul Resmi</h2>
+            <p>Ekstensi terkurasi dan aman untuk memperkaya portal Ovideas Anda.</p>
+        </div>
+        <a href="/plugins" class="btn btn-secondary">Semua Plugin &rarr;</a>
+    </div>
+    <div class="grid-2">
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">Deployment</span>
+                    
+                        <span class="badge badge-free">Gratis (Built-in)</span>
+                    
+                </div>
+                <h3>Ovideas Static Exporter <small style="color: var(--muted); font-weight: 500;">v1.0.0</small></h3>
+                <p style="color: var(--muted); margin: 0;">Ekspor seluruh portal CMS ke HTML statis, search.json, dan .nojekyll untuk GitHub Pages.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">SEO</span>
+                    
+                        <span class="badge badge-free">Gratis (Built-in)</span>
+                    
+                </div>
+                <h3>SEO &amp; XML Sitemap <small style="color: var(--muted); font-weight: 500;">v1.0.0</small></h3>
+                <p style="color: var(--muted); margin: 0;">Meta description per artikel/halaman, /sitemap.xml otomatis, dan feed RSS 2.0 (/feed.xml).</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">Content</span>
+                    
+                        <span class="badge badge-free">Gratis (Built-in)</span>
+                    
+                </div>
+                <h3>Category &amp; Tag Engine <small style="color: var(--muted); font-weight: 500;">v1.0.0</small></h3>
+                <p style="color: var(--muted); margin: 0;">Pengelompokan artikel berbasis kategori, arsip kategori, dan tag multi-relasi di SQLite.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div>
+                <div class="card-top">
+                    <span class="badge">Academic</span>
+                    
+                        <span class="badge badge-pro">Rp 250.000 (Pro)</span>
+                    
+                </div>
+                <h3>OJS Citation &amp; DOI Bridge <small style="color: var(--muted); font-weight: 500;">v1.0.0</small></h3>
+                <p style="color: var(--muted); margin: 0;">Modul integrasi metadata Crossref DOI, BibTeX export, dan indeksasi Google Scholar.</p>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-head">
+        <div>
+            <h2>Artikel &amp; Rilis Terbaru</h2>
+            <p>Dikelola langsung melalui SQLite Ovideas CMS.</p>
+        </div>
+    </div>
 
     <form class="search-bar" method="get" action="/" onsubmit="return ovideasStaticSearch(event)">
-        <input type="search" id="search-input" name="q" value="" placeholder="Cari artikel...">
+        <input type="search" id="search-input" name="q" value="" placeholder="Cari artikel di Ovideas...">
         <button type="submit" class="btn">Cari</button>
         
     </form>
@@ -45,28 +312,28 @@
         
     </div>
     
-</section>
 
-<section class="post-list" id="post-list">
-    
+    <div class="post-list" id="post-list" style="margin-top: 1rem;">
         
-        <article class="post-card">
-            <div class="meta">
-                
-                        
-                                <a href="/category/umum" class="badge">Umum</a>
+            
+            <article class="post-card">
+                <div class="meta">
+                    
                             
+                                    <a href="/category/umum" class="badge">Umum</a>
+                                
+                        
+                    <span>Oleh admin</span>
                     
-                <span>Oleh admin</span>
-                
-                        <span>· 2026-12-14 04:08:13</span>
-                    
-            </div>
-            <h2><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h2>
-            <p>Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
-        </article>
+                            <span>&middot; 2026-12-14 04:08:13</span>
+                        
+                </div>
+                <h3><a href="/post/selamat-datang-di-ovideas">Selamat Datang di Ovideas</a></h3>
+                <p style="margin: 0; color: var(--muted);">Starter CMS berbasis Rust, Axum, SQLite, dan Askama yang ringan dan cepat.</p>
+            </article>
+            
         
-    
+    </div>
 </section>
 
 
@@ -91,8 +358,8 @@ async function ovideasStaticSearch(event) {
     }
     list.innerHTML = matches.map(item => `
         <article class="post-card">
-            <h2><a href="/post/${item.slug}">${item.title}</a></h2>
-            <p>${item.excerpt}</p>
+            <h3><a href="/post/${item.slug}">${item.title}</a></h3>
+            <p style="margin:0;color:var(--muted)">${item.excerpt}</p>
         </article>
     `).join('');
     return false;
@@ -103,8 +370,19 @@ async function ovideasStaticSearch(event) {
     </main>
 
     <footer class="site-footer">
-        <div class="container">
-            <p>Ditenagai oleh <strong>Ovideas</strong> — Rust + Axum + SQLite. <a href="/sitemap.xml">Sitemap</a></p>
+        <div class="container footer-grid">
+            <div>
+                <strong>Ovideas</strong>
+                <p style="margin: 0.35rem 0 0;">Platform CMS generasi baru berbasis Rust, Axum, dan SQLite. Cepat, aman, dan bebas server database terpisah.</p>
+            </div>
+            <div class="footer-links">
+                <a href="/templates">Direktori Template</a>
+                <a href="/plugins">Direktori Plugin</a>
+                <a href="/download">Unduh &amp; Instal</a>
+                <a href="https://github.com/ovideas/ovideas" target="_blank" rel="noopener">GitHub</a>
+                <a href="/sitemap.xml">Sitemap</a>
+                <a href="/feed.xml">RSS</a>
+            </div>
         </div>
     </footer>
 </body>
